@@ -1,0 +1,358 @@
+import { Element } from "../tuvi/types";
+
+export interface StarGlossaryEntry {
+  id: string;
+  name: string;
+  element: Element;
+  category: string;
+  archetype: string;
+  plainMeaning: string;
+  strengths: string;
+  cautions: string;
+}
+
+export const STAR_GLOSSARY: Record<string, StarGlossaryEntry> = {
+  tu_vi: {
+    id: "tu_vi",
+    name: "Tử Vi",
+    element: "tho",
+    category: "Chính tinh (Đế tinh)",
+    archetype: "Chủ tinh điều phối, tổ chức và bao quát",
+    plainMeaning:
+      "Tử Vi tượng trưng cho năng lực định hướng, tư duy tổng thể và tinh thần chịu trách nhiệm. Khi đắc vị và có tả hữu nâng đỡ, người có Tử Vi thường giữ vai trò kết nối và dẫn dắt tập thể.",
+    strengths: "Tầm nhìn rộng, bản lĩnh, trọng danh dự và có khả năng quy tụ nguồn lực.",
+    cautions: "Đôi khi dễ mang tâm lý tự trọng cao hoặc gánh vác nhiều việc một mình nếu thiếu sự chia sẻ.",
+  },
+  thien_co: {
+    id: "thien_co",
+    name: "Thiên Cơ",
+    element: "moc",
+    category: "Chính tinh (Mưu tinh)",
+    archetype: "Trí tuệ linh hoạt, phân tích và thích ứng",
+    plainMeaning:
+      "Thiên Cơ đại diện cho khả năng suy luận nhanh nhạy, lập kế hoạch và thích ứng với sự thay đổi. Phù hợp với các lĩnh vực tư vấn, chiến lược, công nghệ và thiết kế hệ thống.",
+    strengths: "Nhanh trí, giàu ý tưởng, nhân hậu và biết xoay xở linh hoạt.",
+    cautions: "Dễ suy nghĩ nhiều, phân tán mục tiêu nếu ôm đồm quá nhiều kế hoạch cùng lúc.",
+  },
+  thai_duong: {
+    id: "thai_duong",
+    name: "Thái Dương",
+    element: "hoa",
+    category: "Chính tinh (Quý tinh)",
+    archetype: "Quang minh, cống hiến và lan tỏa",
+    plainMeaning:
+      "Thái Dương mang hình tượng ánh sáng mặt trời — đề cao sự minh bạch, nhiệt huyết và tinh thần vì cộng đồng. Rất nhạy với vị trí Miếu/Vượng (ban ngày) so với Hãm địa (ban đêm).",
+    strengths: "Hào sảng, chính trực, năng động và có uy tín xã hội.",
+    cautions: "Dễ hao tổn sức lực vì lo chuyện chung hoặc quá thẳng thắn khi góp ý.",
+  },
+  vu_khuc: {
+    id: "vu_khuc",
+    name: "Vũ Khúc",
+    element: "kim",
+    category: "Chính tinh (Tài tinh)",
+    archetype: "Thực tế, kỷ luật và quản trị tài chính",
+    plainMeaning:
+      "Vũ Khúc là ngôi sao gắn với tính thực tiễn, quyết đoán và hiệu quả tài chính. Người mang dấu ấn Vũ Khúc thường coi trọng hành động cụ thể hơn lời nói suông.",
+    strengths: "Kiên định, giỏi tổ chức công việc, có tư duy quản lý tài sản và mục tiêu rõ ràng.",
+    cautions: "Đôi khi hơi cứng nhắc hoặc kiệm lời trong biểu đạt cảm xúc cá nhân.",
+  },
+  thien_dong: {
+    id: "thien_dong",
+    name: "Thiên Đồng",
+    element: "thuy",
+    category: "Chính tinh (Phúc tinh)",
+    archetype: "Hòa nhã, hưởng thụ tinh thần và đổi mới nhẹ nhàng",
+    plainMeaning:
+      "Thiên Đồng gắn với tâm thế cởi mở, yêu đời, thích trải nghiệm mới và có khả năng xoa dịu căng thẳng. Thường phát huy tốt qua quá trình rèn luyện tính bền bỉ.",
+    strengths: "Dễ gần, lạc quan, sáng tạo và biết tận hưởng giá trị tinh thần.",
+    cautions: "Có xu hướng đổi hướng khi gặp việc lặp lại hoặc trì hoãn nếu thiếu kỷ luật.",
+  },
+  liem_trinh: {
+    id: "liem_trinh",
+    name: "Liêm Trinh",
+    element: "hoa",
+    category: "Chính tinh (Thứ đào hoa / Quan lộc chủ)",
+    archetype: "Nguyên tắc, thẩm mỹ và nội lực mạnh",
+    plainMeaning:
+      "Liêm Trinh kết hợp giữa tính kỷ luật nghiêm túc với cảm quan nghệ thuật và ngoại giao tinh tế. Đây là ngôi sao biến hóa mạnh tùy theo các sao hội chiếu.",
+    strengths: "Quyết liệt, có gu thẩm mỹ, giỏi ngoại giao và giữ nguyên tắc trong công việc.",
+    cautions: "Dễ căng thẳng nội tâm hoặc khắt khe với bản thân và người xung quanh.",
+  },
+  thien_phu: {
+    id: "thien_phu",
+    name: "Thiên Phủ",
+    element: "tho",
+    category: "Chính tinh (Tài khố tinh)",
+    archetype: "Điềm tĩnh, tích lũy và giữ gìn nền tảng",
+    plainMeaning:
+      "Thiên Phủ ví như kho tàng vững chãi — thiên về sự cẩn trọng, ổn định, khả năng quản trị nguồn lực và xây dựng nền móng bền vững dài lâu.",
+    strengths: "Chín chắn, đáng tin cậy, biết tích lũy và giữ nhịp sống cân bằng.",
+    cautions: "Đôi khi thiên về an toàn, ngại mạo hiểm đột phá khi cần đổi mới nhanh.",
+  },
+  thai_am: {
+    id: "thai_am",
+    name: "Thái Âm",
+    element: "thuy",
+    category: "Chính tinh (Phú tinh)",
+    archetype: "Tinh tế, nội tâm sâu và tích lũy bền bỉ",
+    plainMeaning:
+      "Thái Âm mang sắc thái dịu nhẹ của ánh trăng — giàu trực giác, chu đáo, yêu cái đẹp và có duyên với tích sản, bất động sản hoặc các công việc đòi hỏi sự tỉ mỉ.",
+    strengths: "Nhẹ nhàng, sâu sắc, biết lắng nghe và quản lý kế hoạch dài hạn tốt.",
+    cautions: "Nhạy cảm với môi trường cảm xúc, dễ lo âu thầm lặng khi gặp áp lực.",
+  },
+  tham_lang: {
+    id: "tham_lang",
+    name: "Tham Lang",
+    element: "thuy",
+    category: "Chính tinh (Đào hoa chủ)",
+    archetype: "Đa tài, giao tiếp cuốn hút và giàu khát vọng",
+    plainMeaning:
+      "Tham Lang biểu trưng cho sức sống mạnh, ham học hỏi nhiều lĩnh vực, khả năng giao thiệp rộng và động lực khám phá lớn.",
+    strengths: "Linh hoạt, khéo léo trong quan hệ xã hội, giàu năng lượng và thích ứng nhanh.",
+    cautions: "Cần quản trị tốt sự tập trung và tránh dàn trải đam mê hoặc chi tiêu cảm tính.",
+  },
+  cu_mon: {
+    id: "cu_mon",
+    name: "Cự Môn",
+    element: "thuy",
+    category: "Chính tinh (Ám tinh / Ngôn ngữ)",
+    archetype: "Phản biện sắc bén, nghiên cứu sâu và năng lực diễn đạt",
+    plainMeaning:
+      "Cự Môn đại diện cho tư duy phân tích cặn kẽ, đặt câu hỏi đến tận gốc rễ và sức mạnh của ngôn từ (pháp lý, giảng dạy, nghiên cứu, truyền thông).",
+    strengths: "Sắc sảo, trung thực với chi tiết, giỏi tranh luận và đào sâu chuyên môn.",
+    cautions: "Dễ vướng hiểu lầm trong giao tiếp nếu nói quá thẳng hoặc đa nghi quá mức.",
+  },
+  thien_tuong: {
+    id: "thien_tuong",
+    name: "Thiên Tướng",
+    element: "thuy",
+    category: "Chính tinh (Ấn tinh)",
+    archetype: "Chính trực, hỗ trợ đắc lực và trọng chữ tín",
+    plainMeaning:
+      "Thiên Tướng như chiếc ấn tín — tượng trưng cho sự công minh, tinh thần tương trợ, tác phong chuẩn mực và khả năng giữ cân bằng trong tập thể.",
+    strengths: "Đáng tin cậy, có trách nhiệm, biết điều hòa mâu thuẫn và giữ hình ảnh tốt.",
+    cautions: "Đôi khi dễ bị ảnh hưởng bởi môi trường xung quanh hoặc quá nể nang người khác.",
+  },
+  thien_luong: {
+    id: "thien_luong",
+    name: "Thiên Lương",
+    element: "moc",
+    category: "Chính tinh (Ấm tinh)",
+    archetype: "Che chở, điềm đạm và tư duy chuẩn mực",
+    plainMeaning:
+      "Thiên Lương mang tính chất bảo hộ, chín chắn, trọng đạo lý và thích hợp với vai trò cố vấn, giáo dục, y tế, giám sát hoặc quản trị rủi ro.",
+    strengths: "Bình tĩnh trước biến động, nhân hậu, suy nghĩ thấu đáo và có chiều sâu.",
+    cautions: "Có lúc hơi nguyên tắc hoặc thích tự giải quyết mọi việc theo khuôn mẫu cũ.",
+  },
+  that_sat: {
+    id: "that_sat",
+    name: "Thất Sát",
+    element: "kim",
+    category: "Chính tinh (Tướng tinh)",
+    archetype: "Dũng cảm, độc lập và quyết đoán",
+    plainMeaning:
+      "Thất Sát tượng trưng cho tinh thần tiên phong, dám nhận thử thách khó và không ngại tự lập. Khi được định hướng tốt sẽ tạo bước tiến rõ nét.",
+    strengths: "Quyết liệt, thẳng thắn, tự chủ cao và có sức bật mạnh trong nghịch cảnh.",
+    cautions: "Cần tiết chế sự nóng vội và chú ý lắng nghe ý kiến cộng sự.",
+  },
+  pha_quan: {
+    id: "pha_quan",
+    name: "Phá Quân",
+    element: "thuy",
+    category: "Chính tinh (Hao tinh / Khai phá)",
+    archetype: "Đổi mới, tiên phong và tái cấu trúc",
+    plainMeaning:
+      "Phá Quân đại diện cho năng lượng phá cũ lập mới — thích sáng tạo cách làm khác biệt, cải tổ quy trình và mở đường trong môi trường biến động.",
+    strengths: "Can đảm, sáng tạo đột phá, không sợ thay đổi và hành động dứt khoát.",
+    cautions: "Cần chú trọng bước duy trì hậu cần và quản trị rủi ro sau khi khởi xướng.",
+  },
+  loc_ton: {
+    id: "loc_ton",
+    name: "Lộc Tồn",
+    element: "tho",
+    category: "Cát tinh",
+    archetype: "Tích lũy tài lộc và dự phòng bền vững",
+    plainMeaning:
+      "Lộc Tồn là sao chủ về sự tích góp, thận trọng và nguồn lực dự phòng, luôn có Kình Dương và Đà La kẹp hai bên để nhắc nhở giữ cân bằng.",
+    strengths: "Biết quản lý nguồn lực và giữ sự ổn định tài chính.",
+    cautions: "Tránh quá thận trọng đến mức bỏ lỡ cơ hội hợp tác tốt.",
+  },
+  hoa_loc: {
+    id: "hoa_loc",
+    name: "Hóa Lộc",
+    element: "moc",
+    category: "Tứ Hóa",
+    archetype: "Thuận lợi, nguồn thu và duyên lành",
+    plainMeaning:
+      "Hóa Lộc làm tăng sắc thái hanh thông, cởi mở và cơ hội tạo giá trị tại cung mà nó đóng.",
+    strengths: "Tạo cảm hứng tích cực, thu hút cơ hội và cải thiện dòng tài chính.",
+    cautions: "Tránh chủ quan hoặc tiêu dùng quá thoáng tay khi đang thuận lợi.",
+  },
+  hoa_quyen: {
+    id: "hoa_quyen",
+    name: "Hóa Quyền",
+    element: "moc",
+    category: "Tứ Hóa",
+    archetype: "Chủ động, năng lực thực thi và vị thế",
+    plainMeaning:
+      "Hóa Quyền nhấn mạnh tính tự chủ, tinh thần nắm quyền kiểm soát công việc và khả năng tạo ảnh hưởng.",
+    strengths: "Tăng sự quyết đoán, trách nhiệm và sức bền khi theo đuổi mục tiêu.",
+    cautions: "Cần giữ sự mềm dẻo để tránh tạo áp lực quá mức lên đồng đội hoặc người thân.",
+  },
+  hoa_khoa: {
+    id: "hoa_khoa",
+    name: "Hóa Khoa",
+    element: "thuy",
+    category: "Tứ Hóa",
+    archetype: "Học thuật, uy tín và hóa giải nhẹ nhàng",
+    plainMeaning:
+      "Hóa Khoa là đệ nhất giải thần về mặt trí tuệ — biểu trưng cho học vấn, danh tiếng tốt và cách xử lý vấn đề văn minh, khéo léo.",
+    strengths: "Giúp giảm nhẹ xung đột, nâng cao uy tín chuyên môn và tư duy sáng suốt.",
+    cautions: "Đôi khi cân nhắc quá nhiều về hình ảnh nên chậm đưa ra quyết định mạnh.",
+  },
+  hoa_ky: {
+    id: "hoa_ky",
+    name: "Hóa Kỵ",
+    element: "thuy",
+    category: "Tứ Hóa",
+    archetype: "Điểm nút cần rèn luyện, chú tâm và gỡ vướng",
+    plainMeaning:
+      "Hóa Kỵ không đơn thuần là điều xấu; đây là điểm thu hút nhiều sự bận tâm, đòi hỏi minh bạch, kiên nhẫn và cẩn trọng hơn bình thường.",
+    strengths: "Tạo động lực đào sâu chuyên môn, tăng sự tập trung vào vấn đề cốt lõi.",
+    cautions: "Dễ nảy sinh hiểu lầm, áp lực tâm lý hoặc trở ngại giấy tờ nếu vội vàng.",
+  },
+  ta_phu: {
+    id: "ta_phu",
+    name: "Tả Phù",
+    element: "tho",
+    category: "Lục Cát tinh",
+    archetype: "Sự hỗ trợ thực tế từ đồng hành và cộng sự",
+    plainMeaning: "Tả Phù biểu trưng cho sự trợ lực, khả năng làm việc nhóm và người đồng hành đáng tin.",
+    strengths: "Dễ có người nâng đỡ hoặc phối hợp ăn ý trong công việc.",
+    cautions: "Nên phân định rõ vai trò khi làm việc chung để tránh ỷ lại.",
+  },
+  huu_bat: {
+    id: "huu_bat",
+    name: "Hữu Bật",
+    element: "thuy",
+    category: "Lục Cát tinh",
+    archetype: "Trợ lực tinh tế và linh hoạt",
+    plainMeaning: "Hữu Bật hỗ trợ khả năng điều phối mềm mại, xoay xở khéo léo và mở rộng kết nối.",
+    strengths: "Tăng độ uyển chuyển trong giao tiếp và hợp tác.",
+    cautions: "Giữ ranh giới rõ ràng trong các mối quan hệ công tư.",
+  },
+  van_xuong: {
+    id: "van_xuong",
+    name: "Văn Xương",
+    element: "kim",
+    category: "Lục Cát tinh",
+    archetype: "Tư duy hệ thống, học thuật và văn bản",
+    plainMeaning: "Văn Xương gắn với khả năng học tập chính quy, viết lách, trình bày mạch lạc và bằng cấp.",
+    strengths: "Sắc sảo về lý thuyết, cẩn thận trong văn bản và thi cử.",
+    cautions: "Chú ý kết hợp kiến thức với thực hành thực tế.",
+  },
+  van_khuc: {
+    id: "van_khuc",
+    name: "Văn Khúc",
+    element: "thuy",
+    category: "Lục Cát tinh",
+    archetype: "Tài hoa, diễn đạt và cảm quan nghệ thuật",
+    plainMeaning: "Văn Khúc đại diện cho sự khéo léo trong ăn nói, sáng tạo, nghệ thuật và kỹ năng thực chiến.",
+    strengths: "Linh hoạt trong truyền đạt, có khiếu thẩm mỹ và thuyết phục.",
+    cautions: "Tránh để cảm xúc lấn át lý trí khi ra quyết định quan trọng.",
+  },
+  thien_khoi: {
+    id: "thien_khoi",
+    name: "Thiên Khôi",
+    element: "hoa",
+    category: "Lục Cát tinh (Quý nhân)",
+    archetype: "Quý nhân công khai, cơ hội rõ ràng",
+    plainMeaning: "Thiên Khôi biểu trưng cho cơ hội nâng đỡ từ cấp trên, người đi trước hoặc môi trường uy tín.",
+    strengths: "Dễ gặp người chỉ dẫn đúng lúc và có phong thái chững chạc.",
+    cautions: "Nên chủ động trau dồi năng lực để xứng đáng với cơ hội được trao.",
+  },
+  thien_viet: {
+    id: "thien_viet",
+    name: "Thiên Việt",
+    element: "hoa",
+    category: "Lục Cát tinh (Quý nhân)",
+    archetype: "Quý nhân âm thầm, cơ hội bất ngờ",
+    plainMeaning: "Thiên Việt mang ý nghĩa sự trợ giúp kín đáo, duyên gặp đúng người đúng thời điểm.",
+    strengths: "Thường có lối thoát tốt khi gặp nút thắt.",
+    cautions: "Luôn giữ thái độ biết ơn và chủ động chuẩn bị trước.",
+  },
+  thien_ma: {
+    id: "thien_ma",
+    name: "Thiên Mã",
+    element: "hoa",
+    category: "Cát tinh (Động tinh)",
+    archetype: "Dịch chuyển, bứt phá và mở rộng không gian sống",
+    plainMeaning: "Thiên Mã tượng trưng cho sự năng động, di chuyển, thay đổi môi trường hoặc cơ hội từ phương xa.",
+    strengths: "Chủ động nắm bắt cơ hội mới, có sức bật khi thay đổi môi trường.",
+    cautions: "Cần sắp xếp lịch trình hợp lý để tránh quá tải vì bận rộn liên tục.",
+  },
+  kinh_duong: {
+    id: "kinh_duong",
+    name: "Kình Dương",
+    element: "kim",
+    category: "Lục Sát tinh",
+    archetype: "Xung lực mạnh, thẳng thắn và quyết liệt",
+    plainMeaning: "Kình Dương mang năng lượng sắc bén, dám đối diện thử thách nhưng cũng dễ tạo ma sát nếu thiếu kiềm chế.",
+    strengths: "Tạo sức đột phá nhanh và khả năng xử lý tình huống khẩn cấp.",
+    cautions: "Chú ý giữ bình tĩnh trong tranh luận và an toàn khi vận động/đi lại.",
+  },
+  da_la: {
+    id: "da_la",
+    name: "Đà La",
+    element: "kim",
+    category: "Lục Sát tinh",
+    archetype: "Kiên trì sâu sắc nhưng dễ trì trệ",
+    plainMeaning: "Đà La gợi ý những tiến trình chậm mà chắc, đòi hỏi sự bền bỉ tháo gỡ thay vì nóng vội.",
+    strengths: "Có sức chịu đựng cao và phù hợp nghiên cứu chuyên sâu.",
+    cautions: "Tránh suy nghĩ luẩn quẩn hoặc chần chừ kéo dài trước quyết định cần thiết.",
+  },
+  dia_khong: {
+    id: "dia_khong",
+    name: "Địa Không",
+    element: "hoa",
+    category: "Lục Sát tinh",
+    archetype: "Tư duy phi truyền thống và biến động bất ngờ",
+    plainMeaning: "Địa Không phá vỡ lối mòn, kích thích tư duy sáng tạo độc đáo nhưng cũng khiến kế hoạch dễ biến động nếu thiếu dự phòng.",
+    strengths: "Sáng tạo khác biệt, trực giác mạnh và khả năng nhìn vấn đề ngoài khuôn khổ.",
+    cautions: "Luôn có phương án dự phòng tài chính và tránh đầu tư cảm tính.",
+  },
+  dia_kiep: {
+    id: "dia_kiep",
+    name: "Địa Kiếp",
+    element: "hoa",
+    category: "Lục Sát tinh",
+    archetype: "Trải nghiệm thực tế mạnh mẽ và bài học bản lĩnh",
+    plainMeaning: "Địa Kiếp gắn với những bước ngoặt nhanh đòi hỏi bản lĩnh thực tế và khả năng kiểm soát rủi ro.",
+    strengths: "Rèn luyện sự sắc sảo, linh hoạt ứng biến trước biến cố.",
+    cautions: "Hạn chế quyết định liều lĩnh và rà soát kỹ cam kết hợp đồng.",
+  },
+  hoa_tinh: {
+    id: "hoa_tinh",
+    name: "Hỏa Tinh",
+    element: "hoa",
+    category: "Lục Sát tinh",
+    archetype: "Nhiệt huyết bùng phát và tốc độ cao",
+    plainMeaning: "Hỏa Tinh tạo sức nóng, sự sôi nổi và khả năng bùng nổ nhanh trong hành động.",
+    strengths: "Hành động dứt khoát, giàu năng lượng khi khởi động dự án.",
+    cautions: "Cần quản trị cảm xúc nóng nảy và chú ý nhịp nghỉ ngơi.",
+  },
+  linh_tinh: {
+    id: "linh_tinh",
+    name: "Linh Tinh",
+    element: "hoa",
+    category: "Lục Sát tinh",
+    archetype: "Bền bỉ âm ỉ và độ nhạy nội tâm",
+    plainMeaning: "Linh Tinh mang nguồn lực âm ỉ, kiên trì nhưng dễ tích tụ căng thẳng nếu giữ trong lòng quá lâu.",
+    strengths: "Tập trung sâu và có sức bật bền bỉ trong dài hạn.",
+    cautions: "Nên chia sẻ áp lực sớm thay vì dồn nén cảm xúc.",
+  },
+};
+
+export function getStarGlossaryEntry(starId: string): StarGlossaryEntry | null {
+  return STAR_GLOSSARY[starId] ?? null;
+}
